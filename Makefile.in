@@ -1,0 +1,25 @@
+# ----------------------------------------------------------
+# Compiler configuration
+# ----------------------------------------------------------
+CC = mpicxx
+CXX = $(CC)
+CFLAGS = -std=c++11 -Wall -O3
+CLIBS = -lm
+AR = ar rcu
+RANLIB = ranlib 
+
+
+# ----------------------------------------------------------
+# Optional dependencies (set to 1 if available)
+# ----------------------------------------------------------
+HAVE_MPI = 1
+HAVE_HDF5 = 1
+HAVE_FFTW = 1
+HAVE_RNPL = 0
+
+
+# ----------------------------------------------------------
+# System library directories
+# ----------------------------------------------------------
+H5I = -I/APP/u22/x86/modulepath/application/hdf5/1.10.6-icc-oneapi2023.2-openmpi-5.0.0/include
+H5L = -L/APP/u22/x86/modulepath/application/hdf5/1.10.6-icc-oneapi2023.2-openmpi-5.0.0/lib -lhdf5

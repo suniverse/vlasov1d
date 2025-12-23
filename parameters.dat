@@ -1,0 +1,17 @@
+GridDimensions         = 64 256 1 
+NumberOfGhostZones     = 1
+xrange                 = 0.0 6.4
+vrange                 = -0.01 0.01
+
+Amplitude              = 5e-4
+vth                    = 1e-3
+nparticle              = 1.0
+
+dt                     = 0.002
+
+CFLSafetyNumber        = 0.5
+DataDumpInterval       = 0.25
+
+StopTime               = 20.0
+#StopCycle             = 1
+
